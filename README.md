@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React & Tailwind CSS Starter Pack
 
 This is a starter pack for creating React projects with Tailwind CSS configured. It uses React version **18.2** and Tailwind CSS version **3.2**.
@@ -29,3 +30,7 @@ The project is set up to use `postcss-cli` to process your CSS files. You can ad
 ## Contributing
 
 Contributions are welcome! If you have any suggestions or find any issues, please feel free to open an issue or a pull request.
+=======
+# StudyNotion
+StudyNotion is an ed-tech platform built to make online learning more accessible and interactive. It allows students to explore courses, learn new skills, and manage their learning journey, while instructors can create and share educational content. Built using modern web technologies as part of my MERN stack development journey.
+>>>>>>> 6c084b6b560d691f4779ded1281ad4296ef5f8df
