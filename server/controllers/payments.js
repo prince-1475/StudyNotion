@@ -60,8 +60,11 @@ exports.capturePayment = async (req, res) => {
     const paymentResponse = await instance.orders.create(options)
     console.log(paymentResponse)
     res.json({
-      success: true,
-      data: paymentResponse,
+  success: true,
+  key: process.env.RAZORPAY_KEY,
+  data: paymentResponse,
+      // success: true,
+      // data: paymentResponse,
     })
   } catch (error) {
     console.log(error)
